@@ -1,11 +1,11 @@
 title: Marvel Quiz
+Avengers, X-Men, marvel multiverse questions
 
 * use variables
 * use strings
 * if/else
-* use questions
-* avengers, x-men, marvel multiverse questions
-
+* true or false
+* multi-choice 
 
 
 
