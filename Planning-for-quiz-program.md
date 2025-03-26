@@ -1,7 +1,6 @@
-title: Marvel Quiz
-Avengers, X-Men, marvel multiverse questions
+title: Hunt for the wilderpeople quiz
 
-* use variables
+* use variables (interger, floats, booleans)
 * use strings
 * if/else
 * true or false
