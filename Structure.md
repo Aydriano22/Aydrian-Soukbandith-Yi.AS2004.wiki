@@ -1,4 +1,5 @@
-Hunt for the wilder people quiz structuring
+Title = 
+Hunt for the wilderpeople quiz
 Print statement: "Welcome to Hunt for the wilderpeople quiz!" "Try to get 10 points"
 
 Question one:
@@ -30,5 +31,10 @@ points: 2
 Total points: 4
 
 
-Question four: True or false
-Did Aunt Bella die in hunt for the wilderpeople
+Question four: True or false / Yes or no
+Did Aunt Bella die in hunt for the wilderpeople?
+
+
+Question five: Multi-choice
+What crimes did Ricky Baker commit?
+ 
