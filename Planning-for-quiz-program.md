@@ -10,4 +10,4 @@ title: Hunt for the wilderpeople quiz
 
 
 structure: 
-* easy to hard questions
+* simple questions
