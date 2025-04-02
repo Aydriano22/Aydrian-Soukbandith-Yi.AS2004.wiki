@@ -28,3 +28,7 @@ d) Rhys Darby
 
 points: 2
 Total points: 4
+
+
+Question four: True or false
+Did Aunt Bella die in hunt for the wilderpeople
