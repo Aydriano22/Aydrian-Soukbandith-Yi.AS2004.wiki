@@ -32,9 +32,25 @@ Total points: 4
 
 
 Question four: True or false / Yes or no
-Did Aunt Bella die in hunt for the wilderpeople?
+Did Aunt Bella die in Hunt for the Wilderpeople?
+correct answer = true
+incorrect answer = false
 
+points: 2
+total points: 6
 
 Question five: Multi-choice
 What crimes did Ricky Baker commit?
- 
+A. Disobedience
+B. Crashing
+C. Stealing
+D. Robbery
+
+correct answer = disobedience and stealing
+incorrect answer = crashing or robbery
+
+points: 3 
+total points: 9
+
+Question Six: 
+
