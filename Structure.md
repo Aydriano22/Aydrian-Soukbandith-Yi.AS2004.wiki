@@ -52,8 +52,12 @@ incorrect answer = crashing or robbery
 points: 3 
 total points: 9
 
-Question Six: 
+Question Six: Multi-choice
 What year did Hunt for the Wilderpeople movie come out?
+Correct answer = 2016
+
+
+your results
 
 
 
