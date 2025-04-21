@@ -67,9 +67,13 @@ C. 2016
 D. 2018
 Correct answer = 2016
 Response = "That's correct"
+points = +1
+Total points = 10
 
 Quiz ended
 print("Your results " + str(points) + "points correct")
+
+
 
 
 
