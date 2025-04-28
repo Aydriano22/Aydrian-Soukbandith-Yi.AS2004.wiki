@@ -2,7 +2,7 @@ Title =
 Hunt for the Wilderpeople quiz
 Print statement: "Welcome to Hunt for the Wilderpeople quiz!" "Try to get 10 points"
 
-Question one: Multi-Choice
+# Question one: Multi-Choice
 "Who directed Hunt for the Wilderpeople movie?"
 A. Peter Jackson
 B. Taika Waititi
@@ -13,7 +13,7 @@ response: "That's correct"
 if answer wrong: "That's incorrect"
 points: +1
 
-Question two: Multi-Choice
+# Question two: Multi-Choice
 "Who played Ricky Baker?"
 A. James Rolleston
 B. Teoreore Ngatai
@@ -25,7 +25,7 @@ if answer wrong: "That's incorrect, but keep trying"
 points: +1
 Total points: 2
 
-Question three: Multi-choice
+# Question three: Multi-choice
 Who played Uncle Hec?
 A. Sam Neil 
 B. Hugh Jackman 
@@ -39,7 +39,7 @@ points: +2
 Total points: 4
 
 
-Question four: True or false / Yes or no
+# Question four: True or false / Yes or no
 Did Aunt Bella die in Hunt for the Wilderpeople?
 correct answer = true
 incorrect answer = false
@@ -47,7 +47,7 @@ incorrect answer = false
 points: +2
 total points: 6
 
-Question five: Multi-choice
+# Question five: Multi-choice
 What crimes did Ricky Baker commit?
 A. Eating
 B. Crashing
@@ -59,7 +59,7 @@ Response = "That's correct, Nice!"
 points: +3 
 total points: 9
 
-Question Six: Multi-choice
+# Question Six: Multi-choice
 What year did Hunt for the Wilderpeople movie come out?
 A. 2015
 B. 2017
