@@ -18,10 +18,11 @@ B. Teoreore Ngatai
 C. Julian Dennison
 
 Correct Answer = Julian Dennison
-print("That's correct, you're on to it")
-Else: print("That's incorrect, but keep trying") 
+print("That's correct, you're on to it") 
 points: +1
 Total points: 2
+Else: print("That's incorrect, but keep trying") 
+
 
 # Question three: Multi-choice
 Who played Uncle Hec?
@@ -31,10 +32,10 @@ C. Russel Crowe
 D. Rhys Darby
 
 Correct Answer = Sam Neil
-print("That's correct")
-Else: print("That's incorrect")
+print("That's correct") 
 points: +2
 Total points: 4
+Else: print("That's incorrect")
 
 
 # Question four: True or false / Yes or no
@@ -43,7 +44,7 @@ True? Or False?
 Correct Answer = True
 Incorrect Answer = False
 points: +2
-total points: 6
+total points:6
 
 # Question five: Multi-choice
 What crimes did Ricky Baker commit?
@@ -53,10 +54,11 @@ C. Stealing
 D. Robbery
 
 Correct Answer = Stealing
-print("That's correct, Nice!")
-Else: print("That's incorrect")
+print("That's correct, Nice!") 
 points: +3 
 total points: 9
+Else: print("That's incorrect")
+
 
 # Question Six: Multi-choice
 What year did Hunt for the Wilderpeople movie come out?
