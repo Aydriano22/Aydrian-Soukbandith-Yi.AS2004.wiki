@@ -1,6 +1,5 @@
-Title = 
-Hunt for the Wilderpeople quiz
-Print statement: "Welcome to Hunt for the Wilderpeople quiz!" "Try to get 10 points"
+# Title = Hunt for the Wilderpeople quiz
+Print("Welcome to Hunt for the Wilderpeople quiz!")
 
 # Question one: Multi-Choice
 "Who directed Hunt for the Wilderpeople movie?"
@@ -8,9 +7,8 @@ A. Peter Jackson
 B. Taika Waititi
 C. Jane Campion 
 
-Answer = Taika Waititi
-response: "That's correct"
-if answer wrong: "That's incorrect"
+Correct Answer = Taika Waititi
+print("That's correct")
 points: +1
 
 # Question two: Multi-Choice
@@ -19,9 +17,9 @@ A. James Rolleston
 B. Teoreore Ngatai
 C. Julian Dennison
 
-answer = Julian Dennison
-response: "That's correct, you're on to it"
-if answer wrong: "That's incorrect, but keep trying" 
+Correct Answer = Julian Dennison
+print("That's correct, you're on to it")
+Else: print("That's incorrect, but keep trying") 
 points: +1
 Total points: 2
 
@@ -32,18 +30,18 @@ B. Hugh Jackman
 C. Russel Crowe
 D. Rhys Darby
 
-Answer = Sam Neil
-Response = "That's correct"
-if answer wrong = "Thats's incorrect"
+Correct Answer = Sam Neil
+print("That's correct")
+Else: print("That's incorrect")
 points: +2
 Total points: 4
 
 
 # Question four: True or false / Yes or no
 Did Aunt Bella die in Hunt for the Wilderpeople?
-correct answer = true
-incorrect answer = false
-
+True? Or False?
+Correct Answer = True
+Incorrect Answer = False
 points: +2
 total points: 6
 
@@ -54,8 +52,9 @@ B. Crashing
 C. Stealing
 D. Robbery
 
-answer = Stealing
-Response = "That's correct, Nice!"
+Correct Answer = Stealing
+print("That's correct, Nice!")
+Else: print("That's incorrect")
 points: +3 
 total points: 9
 
@@ -65,15 +64,10 @@ A. 2015
 B. 2017
 C. 2016
 D. 2018
-Correct answer = 2016
-Response = "That's correct"
+Correct Answer = 2016
+print("That's correct")
 points = +1
 Total points = 10
 
-Quiz ended
 print("Your results " + str(points) + "points correct")
-
-
-
-
-
+print("Quiz program made by Aydrian Soukbandith-Yi")
