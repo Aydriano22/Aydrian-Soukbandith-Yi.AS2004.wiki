@@ -10,6 +10,7 @@ C. Jane Campion
 Correct Answer = Taika Waititi
 print("That's correct")
 points: +1
+Total points: 1
 
 # Question two: Multi-Choice
 "Who played Ricky Baker?"
@@ -33,8 +34,8 @@ D. Rhys Darby
 
 Correct Answer = Sam Neil
 print("That's correct") 
-points: +2
-Total points: 4
+points: +1
+Total points: 3
 Else: print("That's incorrect")
 
 
@@ -43,8 +44,8 @@ Did Aunt Bella die in Hunt for the Wilderpeople?
 True? Or False?
 Correct Answer = True
 Incorrect Answer = False
-points: +2
-total points:6
+points: +1
+total points:4
 
 # Question five: Multi-choice
 What crimes did Ricky Baker commit?
@@ -55,8 +56,8 @@ D. Robbery
 
 Correct Answer = Stealing
 print("That's correct, Nice!") 
-points: +3 
-total points: 9
+points: +1
+total points: 5
 Else: print("That's incorrect")
 
 
@@ -69,7 +70,7 @@ D. 2018
 Correct Answer = 2016
 print("That's correct")
 points = +1
-Total points = 10
+Total points = 6
 
 print("Your results " + str(points) + "points correct")
 print("Quiz program made by Aydrian Soukbandith-Yi")
