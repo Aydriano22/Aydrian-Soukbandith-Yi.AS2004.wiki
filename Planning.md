@@ -1,4 +1,11 @@
-# Title = Hunt for the Wilderpeople quiz
+title: Hunt for the wilderpeople quiz
+
+* use variables (interger, floats, booleans)
+* use strings
+* if/else
+* true or false
+* multi-choice 
+
 Print("Welcome to Hunt for the Wilderpeople quiz!")
 
 # Question one: Multi-Choice
