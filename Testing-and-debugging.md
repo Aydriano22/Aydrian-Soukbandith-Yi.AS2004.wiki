@@ -30,7 +30,7 @@ I had been struggling with printing an input for the answer
 When typing the answer for the question, it'll give me the correct answer
 
 **Unexpected output**
-Error, valid input
+Error, incorrect input
 
 **Fix needed**
 Yes
