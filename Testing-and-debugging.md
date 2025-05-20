@@ -4,7 +4,7 @@ testing/debugs
 # Test 1                                                         
 (April/2025) 
 
-**Description ** 
+**Description** 
 I had a few syntax errors with printing an if/else statement
 
 **Expected output**
@@ -22,7 +22,7 @@ Changing the answer to fix if/else statement
 
 # Test 2
 
-**Description **
+**Description**
 I had been struggling with printing an input for the answer
 
 **Expected output**
@@ -41,7 +41,7 @@ Adding in a lower.() so I can then put lowercase or uppercase while typing the a
 # Test 3
 (2/4/25)
 
-**Description **
+**Description**
 I had a syntax error by printing list
 
 **Expected output**
