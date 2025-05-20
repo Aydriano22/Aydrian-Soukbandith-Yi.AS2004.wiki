@@ -24,7 +24,7 @@ I had been struggling with printing an input for the answer
 When typing the answer for the question, it'll give me the correct answer
 
 **Unexpected output**
-It didn't work
+Syntax error, the answer would malfunction
 
 **Fix needed**
 Yes
@@ -38,7 +38,7 @@ Adding in a lower.() so I can then put lowercase or uppercase while typing the a
 I had a syntax error by printing list
 
 **Expected output**
-The questions will show up 
+The questions will show up correctly
 
 **Unexpected output**
 Printing the list malfunctioned
@@ -47,4 +47,4 @@ Printing the list malfunctioned
 Yes
 
 **Suggested fix**
-Instead of printing every single list for questions, I needed to put all questions into one list
+Instead of printing every single list for each questions, I needed to put all questions into one list
