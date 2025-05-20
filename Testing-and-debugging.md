@@ -14,7 +14,7 @@ Syntax Error
 Yes
 
 **Suggested fix**
-Changing the answers into one in if/else statement
+Changing the answer to fix if/else statement
 
 
 # Test 2
