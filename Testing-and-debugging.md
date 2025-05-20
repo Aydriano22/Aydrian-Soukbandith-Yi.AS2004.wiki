@@ -33,7 +33,8 @@ Yes
 Adding in a lower.() so I can then put lowercase or uppercase while typing the answer
 
 
-(2/4/25) # Test 3
+# Test 3
+(2/4/25)
 I had a syntax error by printing list
 
 **Expected output**
