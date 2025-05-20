@@ -2,7 +2,8 @@ testing/debugs
 
 
 # Test 1                                                         
-(April/2025) I had a few syntax errors with printing an if/else statement
+(April/2025) 
+**Description ** I had a few syntax errors with printing an if/else statement
 
 **Expected output**
 The questions running smoothly
@@ -18,7 +19,7 @@ Changing the answer to fix if/else statement
 
 
 # Test 2
-I had been struggling with printing an input for the answer
+**Description ** I had been struggling with printing an input for the answer
 
 **Expected output**
 When typing the answer for the question, it'll give me the correct answer
@@ -35,7 +36,7 @@ Adding in a lower.() so I can then put lowercase or uppercase while typing the a
 
 # Test 3
 (2/4/25)
-I had a syntax error by printing list
+**Description **I had a syntax error by printing list
 
 **Expected output**
 The questions will show up correctly
