@@ -2,7 +2,7 @@ testing/debugs
 
 
 # Test 1                                                         
-(4/2025) I had a few syntax errors with printing an if/else statement
+(April/2025) I had a few syntax errors with printing an if/else statement
 
 **Expected output**
 The questions running smoothly
